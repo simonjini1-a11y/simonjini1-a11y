@@ -6,6 +6,10 @@ CTO building business automation, native apps and AI systems end to end — arch
 
 Sole technical lead at MRC Group (lab equipment, ~30 people). In 6 months: 9 production automations plus a native Android app, saving roughly 1,000 hours/year — including an AI quote-generation pipeline (878 quotes, 74% zero-touch).
 
+Several of these automations share one backbone (SAP Business One's DI API + Outlook) and cover the full customer lifecycle — marketing campaigns, quote creation, quote follow-up, service-call reminders, and AR collections:
+
+![Automation suite overview](automation-suite-overview.png)
+
 ### Selected work
 
 Clean-room samples recreating real production patterns I built, with fictional data — no company or customer information:
