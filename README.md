@@ -14,11 +14,14 @@ Several of these automations share one backbone (SAP Business One's DI API + Out
 
 Clean-room samples recreating real production patterns I built, with fictional data — no company or customer information:
 
+**Automation**
 - **[agentic-quote-pipeline](https://github.com/simonjini1-a11y/agentic-quote-pipeline)** — agentic email-to-ERP automation pipeline (parsing, dedup, confidence routing, retries)
 - **[email-campaign-engine](https://github.com/simonjini1-a11y/email-campaign-engine)** — multi-brand, multi-language campaign engine with UTM tracking, blacklist management and send-rate control
 - **[erp-safe-batch-update](https://github.com/simonjini1-a11y/erp-safe-batch-update)** — safe bulk field update through a UI-automation surface (SHA-256 audit trail, dry-run mode, stale-row defense)
 - **[ar-collections-reminder](https://github.com/simonjini1-a11y/ar-collections-reminder)** — AR collections automation (overdue-invoice detection, most-recent-PDF matching, skip-with-reason audit logging)
 - **[warehouse-pickup-digitization](https://github.com/simonjini1-a11y/warehouse-pickup-digitization)** — tablet kiosk for digital goods-pickup sign-off (barcode scan, signature capture, signed PDF generation, SAP + document-filing sync)
+
+**Websites**
 - **[mrc-group-site](https://github.com/simonjini1-a11y/mrc-group-site)** — the live website I designed and built for MRC Group
 - **[avi-center-holon](https://github.com/simonjini1-a11y/avi-center-holon)** — independent freelance project: full site for a hardware store in Holon
 
