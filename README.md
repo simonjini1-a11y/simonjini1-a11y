@@ -22,8 +22,8 @@ Clean-room samples recreating real production patterns I built, with fictional d
 - **[warehouse-pickup-digitization](https://github.com/simonjini1-a11y/warehouse-pickup-digitization)** — tablet kiosk for digital goods-pickup sign-off (barcode scan, signature capture, signed PDF generation, SAP + document-filing sync)
 
 **Websites**
-- **[mrc-group-site](https://github.com/simonjini1-a11y/mrc-group-site)** — the live website I designed and built for MRC Group
-- **[avi-center-holon](https://github.com/simonjini1-a11y/avi-center-holon)** — independent freelance project: full site for a hardware store in Holon
+- **[mrc-group.net](https://mrc-group.net)** — the live website I designed and built for MRC Group (English + Hebrew, WCAG 2.1 AA, Lighthouse mobile 96–99)
+- **[avi-center-holon.com](https://avi-center-holon.com)** — independent freelance project: full site and ongoing SEO for a hardware store in Holon (Hebrew + Russian)
 
 ### Stack
 
